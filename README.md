@@ -7,6 +7,7 @@
 | № | Отчёт | Содержание | Код |
 |---:|---|---|---|
 | 1 | [Проектирование базы данных](lab01/) | ER-диаграмма, нормализация, ключи и ограничения | [SQL](lab01/sql/01_schema.sql) |
+| 2 | [Заполнение базы и выборки](lab02/) | Фильтры, сортировка и разбиение результата на страницы | [SQL](lab02/sql/02_queries.sql) |
 
 ## Запуск
 
@@ -15,4 +16,5 @@
 ```bash
 createdb marketplace
 psql -X -v ON_ERROR_STOP=1 -d marketplace -f lab01/sql/01_schema.sql
+psql -X -v ON_ERROR_STOP=1 -d marketplace -f lab02/sql/01_seed.sql
 ```
