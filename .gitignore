@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Редакторы
+.idea/
+.vscode/
+*.swp
+
+# Дампы и выгрузки БД
+*.dump
+*.backup
+dumps/
+
+# Локальные окружения
+.env
+.env.local
